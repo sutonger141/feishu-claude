@@ -3,8 +3,8 @@ const { spawn, execSync } = require('child_process');
 const axios = require('axios');
 const path = require('path');
 
-const APP_ID = 'cli_a95e63f20cf8dcb6';
-const APP_SECRET = 'xKVOBYXzlJnFynsG01yTfgURYCTevLpf';
+const APP_ID = '你的AppID';
+const APP_SECRET = '你的AppSecret';
 
 let tenantToken = '';
 
